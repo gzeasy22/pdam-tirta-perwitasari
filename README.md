@@ -83,6 +83,10 @@ php artisan storage:link
 npm run build
 php artisan serve
 ```
+# 5. ketika url /login (jika ingin masuk ke dashboard admin)
+login menggunakan superadmin@gmail.com dan password superadmin123
+dashboard menggunakan akun admin akan membuka semua fitur (tidak berlaku untuk kepala cabang dll)
+
 
 Buka `http://127.0.0.1:8000`. Akun admin awal dibuat oleh `database/seeders/AdminSeeder.php`.
 
